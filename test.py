@@ -10,3 +10,6 @@ tables()
 print("Hello")
 print("This is AWS jenkins class")
 print("Bye")
+
+for i in range(7):
+    print("This is Shahrokh")
